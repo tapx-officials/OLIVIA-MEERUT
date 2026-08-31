@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  >
+
+  <meta name="theme-color" content="#120d09">
+
+  <title>Olivia Bakery & Sweets | Your Experience</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ambient background -->
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+
+  <!-- ==========================================
+       LOADER
+  =========================================== -->
+
+  <div class="loader" id="loader">
+
+    <div class="loader-logo">
+      <div class="loader-ring"></div>
+
+      <div class="loader-letter">
+        O
+      </div>
+    </div>
+
+    <div class="loader-brand">
+      OLIVIA
+    </div>
+
+    <div class="loader-message" id="loaderMessage">
+      Preparing your experience
+    </div>
+
+    <div class="loader-line">
+      <span></span>
+    </div>
+
+  </div>
+
+
+  <!-- ==========================================
+       APP
+  =========================================== -->
+
+  <main class="app">
+
+    <!-- ========================================
+         FIXED PREMIUM HEADER
+    ========================================= -->
+
+    <header class="top-header">
+
+      <div class="brand">
+
+        <div class="brand-logo">
+          O
+        </div>
+
+        <div class="brand-info">
+
+          <div class="brand-name">
+            OLIVIA
+          </div>
+
+          <div class="brand-subtitle">
+            SWEETS • BAKERY • GIFTING
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Steps -->
+
+      <div class="steps">
+
+        <div class="step active" data-step="1">
+          <span>1</span>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step" data-step="2">
+          <span>2</span>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step" data-step="3">
+          <span>3</span>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step" data-step="4">
+          <span>4</span>
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- ========================================
+         SCREEN AREA
+    ========================================= -->
+
+    <div class="screen-area">
+
+
+      <!-- ======================================
+           SCREEN 1
+      ======================================= -->
+
+      <section class="screen active" id="screen1">
+
+        <div class="intro">
+
+          <span class="eyebrow">
+            YOUR EXPERIENCE
+          </span>
+
+          <h1>
+            What did you
+            <em>experience?</em>
+          </h1>
+
+          <p>
+            Choose what best describes your visit to Olivia.
+          </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+          <button
+            class="category-card"
+            data-category="sweets"
+          >
+
+            <div class="category-icon">
+              <i class="fa-solid fa-candy-cane"></i>
+            </div>
+
+            <div class="category-info">
+
+              <strong>
+                Sweets
+              </strong>
+
+              <span>
+                Mithai & sweet creations
+              </span>
+
+            </div>
+
+            <i class="fa-solid fa-arrow-right category-arrow"></i>
+
+          </button>
+
+
+          <button
+            class="category-card"
+            data-category="bakery"
+          >
+
+            <div class="category-icon">
+              <i class="fa-solid fa-cake-candles"></i>
+            </div>
+
+            <div class="category-info">
+
+              <strong>
+                Bakery
+              </strong>
+
+              <span>
+                Cakes, pastries & baked treats
+              </span>
+
+            </div>
+
+            <i class="fa-solid fa-arrow-right category-arrow"></i>
+
+          </button>
+
+
+          <button
+            class="category-card"
+            data-category="gifting"
+          >
+
+            <div class="category-icon">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+
+            <div class="category-info">
+
+              <strong>
+                Luxury Gifting
+              </strong>
+
+              <span>
+                Curated gifts & premium hampers
+              </span>
+
+            </div>
+
+            <i class="fa-solid fa-arrow-right category-arrow"></i>
+
+          </button>
+
+        </div>
+
+
+        <div class="tiny-note">
+
+          <i class="fa-solid fa-sparkles"></i>
+
+          A few quick taps. That's it.
+
+        </div>
+
+      </section>
+
+
+
+      <!-- ======================================
+           SCREEN 2
+      ======================================= -->
+
+      <section class="screen" id="screen2">
+
+        <div class="intro compact">
+
+          <span class="eyebrow">
+            STEP 02
+          </span>
+
+          <h1>
+            What stood
+            <em>out?</em>
+          </h1>
+
+          <p id="categoryDescription">
+            Select everything you noticed.
+          </p>
+
+        </div>
+
+
+        <!-- ONLY THIS AREA SCROLLS -->
+
+        <div class="options-scroll">
+
+          <div
+            class="options-grid"
+            id="optionsGrid"
+          ></div>
+
+        </div>
+
+
+        <!-- FIXED FOOTER -->
+
+        <div class="fixed-footer">
+
+          <button
+            class="continue-btn"
+            id="continueOptions"
+            disabled
+          >
+
+            <span>
+              Continue
+            </span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+          </button>
+
+        </div>
+
+      </section>
+
+
+
+      <!-- ======================================
+           SCREEN 3
+      ======================================= -->
+
+      <section class="screen" id="screen3">
+
+        <div class="intro compact">
+
+          <span class="eyebrow">
+            STEP 03
+          </span>
+
+          <h1>
+            Rate what you
+            <em>noticed.</em>
+          </h1>
+
+          <p>
+            Give each selected aspect its own rating.
+          </p>
+
+        </div>
+
+
+        <!-- ONLY RATINGS SCROLL -->
+
+        <div class="ratings-scroll">
+
+          <div
+            class="ratings-list"
+            id="ratingsList"
+          ></div>
+
+        </div>
+
+
+        <!-- FIXED FOOTER -->
+
+        <div class="fixed-footer rating-footer">
+
+          <div class="average-preview">
+
+            <div
+              class="average-stars"
+              id="averageStars"
+            >
+              ☆☆☆☆☆
+            </div>
+
+            <div class="average-copy">
+
+              Average
+
+              <strong id="averageRating">
+                0.0
+              </strong>
+
+              / 5
+
+            </div>
+
+          </div>
+
+
+          <button
+            class="continue-btn"
+            id="continueRatings"
+            disabled
+          >
+
+            <span>
+              Create My Review
+            </span>
+
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+          </button>
+
+        </div>
+
+      </section>
+
+
+
+      <!-- ======================================
+           SCREEN 4
+      ======================================= -->
+
+      <section class="screen review-screen" id="screen4">
+
+        <div class="review-heading">
+
+          <div class="success-mark">
+            <i class="fa-solid fa-check"></i>
+          </div>
+
+          <span class="eyebrow">
+            STEP 04 • YOUR REVIEW
+          </span>
+
+          <h1>
+            Your experience,
+            <em>your words.</em>
+          </h1>
+
+        </div>
+
+
+        <!-- REVIEW BOX -->
+
+        <div class="review-box">
+
+          <div class="review-box-top">
+
+            <span>
+              OLIVIA
+            </span>
+
+            <i class="fa-solid fa-quote-right"></i>
+
+          </div>
+
+
+          <div
+            class="review-text"
+            id="reviewText"
+          ></div>
+
+
+          <div class="review-box-bottom">
+
+            <span>
+              Based on your experience
+            </span>
+
+            <i class="fa-solid fa-sparkles"></i>
+
+          </div>
+
+        </div>
+
+
+        <!-- AVERAGE BELOW REVIEW BOX -->
+
+        <div class="review-average">
+
+          <div
+            class="review-stars"
+            id="reviewStars"
+          >
+            ★★★★★
+          </div>
+
+          <div id="reviewAverage">
+            5.0 / 5
+          </div>
+
+        </div>
+
+
+        <!-- SINGLE BUTTON -->
+
+        <button
+          class="google-button"
+          id="googleButton"
+        >
+
+          <span class="google-icon">
+            <i class="fa-brands fa-google"></i>
+          </span>
+
+          <span class="google-button-text">
+            Copy & Open Google Reviews
+          </span>
+
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+        </button>
+
+
+        <p class="google-note">
+
+          <i class="fa-solid fa-circle-info"></i>
+
+          Your review will be copied first, then Google Reviews will open.
+
+        </p>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
